@@ -1,0 +1,25 @@
+{
+  "kind": "collectionType",
+  "collectionName": "assets",
+  "info": {
+    "singularName": "asset",
+    "pluralName": "assets",
+    "displayName": "Asset"
+  },
+  "options": {
+    "draftAndPublish": false
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "assetStatus": {
+      "type": "enumeration",
+      "required": true,
+      "enum": [
+        "published",
+        "rejected",
+        "staged",
+        "pending"
+      ]
+    }
+  }
+}
